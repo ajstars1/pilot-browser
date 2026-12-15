@@ -128,4 +128,4 @@ To use your checkout from Claude Code: `claude mcp add pilot-browser -- node "$P
 
 ## License
 
-[Apache-2.0](LICENSE). Built on [agent-browser](https://github.com/vercel-labs/agent-browser) (Apache-2.0).
+[Apache-2.0](LICENSE). Built on [agent-browser](https://github.com/vercel-labs/agent-browser) (Apache-2.0). Made by [Ayush Jamwal](https://ajstars.in).
